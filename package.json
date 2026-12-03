@@ -34,7 +34,7 @@
     "prepare": "simple-git-hooks"
   },
   "dependencies": {
-    "@satoramoto/zen": "github:satoramoto/zen#c365bc46cc16223555c04925d0f56b6108f9dd40",
+    "@satoramoto/zen": "github:satoramoto/zen#b555dcbda0027bed5948ee9cc7b372d1beef8e82",
     "@tauri-apps/api": "^2.13.0",
     "@tauri-apps/plugin-opener": "^2.7.3",
     "react": "^19.0.0",
